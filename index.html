@@ -2,300 +2,899 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>준서의 팩트체크 꿀템 모음 | 토스 최저가 좌표</title>
-  <meta name="description" content="내년 첫차 준비 · 겨울 차량/자취 가성비 생존템 · 오늘의 토스 하루특가 최저가 좌표 모음" />
-  <meta property="og:title" content="준서의 팩트체크 꿀템 모음 | 토스 최저가 좌표" />
-  <meta property="og:description" content="돈 두 번 안 쓰는 실사용 기준 차량·자취·하루특가 좌표 모음" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b101b" />
+  <title>준서의 토스쇼핑 실사용 좌표 | 선착순 특가 · 차량 · 자취 · 뷰티</title>
+  <meta name="description" content="겨울 차량 · 원룸 자취 · 오아시스 새벽배송 · 뷰티 특가까지 별도 가입 없이 토스 앱 3초 결제 실사용 좌표 모음" />
+  <meta property="og:title" content="준서의 토스쇼핑 실사용 좌표 | TOSS 3초결제" />
+  <meta property="og:description" content="실제 랜딩 검수 완료 · 토스쇼핑 선착순 특가, 오아시스, 뷰티, 차량·자취 소품 검색 좌표" />
   <meta property="og:type" content="website" />
   <style>
     :root {
-      --bg: #0f1117;
-      --card: #181c26;
-      --card-hover: #1f2533;
-      --accent: #3182f6;
-      --accent-soft: rgba(49, 130, 246, 0.16);
-      --hot: #ff4d4f;
-      --hot-soft: rgba(255, 77, 79, 0.16);
-      --text: #f2f4f8;
-      --muted: #9aa4b8;
+      --bg: #0a0e17;
+      --surface: #141a26;
+      --surface-hover: #1b2334;
+      --toss: #3182f6;
+      --toss-bright: #5ca2ff;
+      --toss-soft: rgba(49, 130, 246, 0.16);
+      --hot: #ff5257;
+      --hot-soft: rgba(255, 82, 87, 0.18);
+      --emerald: #22c55e;
+      --emerald-soft: rgba(34, 197, 94, 0.16);
+      --text: #f4f7fc;
+      --text-sub: #9ba7bc;
+      --text-muted: #7b879e;
       --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(49, 130, 246, 0.52);
+      --radius-lg: 18px;
+      --radius-md: 14px;
     }
-    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-    body {
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
       margin: 0;
       padding: 0;
-      background: radial-gradient(circle at top, #182338 0%, var(--bg) 48%);
+      background: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
-      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body {
+      min-height: 100dvh;
+      background:
+        radial-gradient(ellipse 95% 42% at 50% 0%, rgba(49, 130, 246, 0.25) 0%, rgba(10, 14, 23, 0) 72%),
+        var(--bg);
       display: flex;
       justify-content: center;
     }
+
     .wrap {
       width: 100%;
       max-width: 480px;
-      padding: 28px 16px 40px;
+      padding: max(20px, env(safe-area-inset-top)) 15px max(40px, env(safe-area-inset-bottom));
     }
+
+    /* Profile Header */
     .profile {
       text-align: center;
-      margin-bottom: 20px;
+      margin-bottom: 15px;
     }
-    .avatar {
+
+    .avatar-ring {
       width: 72px;
       height: 72px;
+      margin: 0 auto 10px;
+      padding: 3px;
       border-radius: 22px;
-      margin: 0 auto 12px;
-      background: linear-gradient(135deg, #3182f6 0%, #1b64da 100%);
+      background: linear-gradient(135deg, #3182f6 0%, #60a5fa 60%, #22c55e 100%);
+      box-shadow: 0 12px 30px rgba(49, 130, 246, 0.34);
+    }
+
+    .avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 19px;
+      background: #101624;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 30px;
-      box-shadow: 0 10px 28px rgba(49, 130, 246, 0.35);
+      font-size: 29px;
     }
-    .handle {
-      display: inline-block;
-      font-size: 12px;
+
+    .handle-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      max-width: 100%;
+      font-size: 11.8px;
       font-weight: 700;
-      color: #6aa8ff;
-      background: var(--accent-soft);
-      padding: 4px 10px;
+      color: #8bc0ff;
+      background: var(--toss-soft);
+      border: 1px solid rgba(49, 130, 246, 0.32);
+      padding: 4px 11px;
       border-radius: 999px;
       margin-bottom: 8px;
     }
-    h1 {
-      margin: 0 0 8px;
-      font-size: 21px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
+
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      flex: 0 0 auto;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.24);
     }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 20.5px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      word-break: keep-all;
+    }
+
     .subtitle {
       margin: 0;
-      font-size: 13.5px;
-      line-height: 1.55;
-      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.52;
+      color: var(--text-sub);
       white-space: pre-line;
+      word-break: keep-all;
     }
+
+    .quick-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .action-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      min-height: 36px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .action-btn:hover,
+    .action-btn:active {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    /* Countdown Urgency Banner */
+    .countdown-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 14px 0 12px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, rgba(255, 82, 87, 0.18) 0%, rgba(49, 130, 246, 0.16) 100%);
+      border: 1px solid rgba(255, 82, 87, 0.35);
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .countdown-left {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .countdown-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #ff9497;
+    }
+
+    .countdown-sub {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text);
+      word-break: keep-all;
+    }
+
+    .countdown-timer {
+      flex: 0 0 auto;
+      font-variant-numeric: tabular-nums;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: #ffffff;
+      background: rgba(10, 14, 23, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 6px 10px;
+      border-radius: 10px;
+      white-space: nowrap;
+    }
+
+    /* Search */
     .search-box {
       position: relative;
-      margin: 18px 0 12px;
+      margin: 10px 0 10px;
     }
+
     .search-box input {
       width: 100%;
-      background: var(--card);
+      min-height: 44px;
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 12px 14px 12px 38px;
+      border-radius: var(--radius-md);
+      padding: 11px 14px 11px 38px;
       color: var(--text);
       font-size: 14px;
       outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
     }
+
+    .search-box input::placeholder {
+      color: var(--text-muted);
+    }
+
     .search-box input:focus {
-      border-color: var(--accent);
+      border-color: var(--toss);
+      box-shadow: 0 0 0 3px rgba(49, 130, 246, 0.18);
     }
+
     .search-icon {
       position: absolute;
       left: 13px;
       top: 50%;
       transform: translateY(-50%);
       font-size: 14px;
-      opacity: 0.65;
+      opacity: 0.72;
+      pointer-events: none;
     }
+
+    /* Category Filter Tabs */
     .tabs {
       display: flex;
-      gap: 6px;
+      gap: 7px;
       overflow-x: auto;
-      padding-bottom: 6px;
-      margin-bottom: 14px;
+      padding: 2px 0 10px;
+      margin-bottom: 6px;
       scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
     }
-    .tabs::-webkit-scrollbar { display: none; }
+
+    .tabs::-webkit-scrollbar {
+      display: none;
+    }
+
     .tab {
       flex: 0 0 auto;
+      min-height: 36px;
       border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--muted);
-      padding: 7px 13px;
+      background: var(--surface);
+      color: var(--text-sub);
+      padding: 8px 14px;
       border-radius: 999px;
       font-size: 13px;
-      font-weight: 600;
+      font-weight: 700;
       cursor: pointer;
       transition: all 0.15s ease;
     }
+
     .tab.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
+      background: var(--toss);
+      border-color: var(--toss);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(49, 130, 246, 0.36);
     }
+
+    /* Cards */
     .list {
       display: flex;
       flex-direction: column;
       gap: 11px;
     }
-    .card {
+
+    .card-shell {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease;
+      overflow: hidden;
+    }
+
+    .card-shell:hover,
+    .card-shell:active {
+      background: var(--surface-hover);
+      transform: translateY(-1px);
+      border-color: var(--border-strong);
+    }
+
+    .card-shell.highlight {
+      background: linear-gradient(135deg, rgba(49, 130, 246, 0.25) 0%, rgba(20, 26, 38, 0.98) 72%);
+      border-color: rgba(49, 130, 246, 0.68);
+      box-shadow: 0 10px 28px rgba(49, 130, 246, 0.2);
+    }
+
+    .card-link {
       display: block;
       text-decoration: none;
       color: inherit;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 15px 16px;
-      transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease;
+      padding: 15px 15px 12px;
     }
-    .card:hover, .card:active {
-      background: var(--card-hover);
-      transform: translateY(-1px);
-      border-color: rgba(49, 130, 246, 0.45);
-    }
-    .card.highlight {
-      background: linear-gradient(135deg, rgba(49, 130, 246, 0.22) 0%, rgba(24, 28, 38, 0.96) 70%);
-      border-color: rgba(49, 130, 246, 0.6);
-      box-shadow: 0 8px 24px rgba(49, 130, 246, 0.18);
-    }
+
     .card-top {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
-      margin-bottom: 6px;
+      gap: 8px;
+      margin-bottom: 8px;
     }
+
+    .badges {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+
     .badge {
       font-size: 11px;
       font-weight: 700;
       padding: 3px 8px;
       border-radius: 6px;
-      background: var(--accent-soft);
-      color: #7bb4ff;
+      background: var(--toss-soft);
+      color: #8bc0ff;
     }
-    .card.highlight .badge {
+
+    .card-shell.highlight .badge {
       background: var(--hot-soft);
-      color: #ff7875;
+      color: #ff8c90;
     }
-    .arrow {
-      font-size: 12px;
+
+    .badge-fast {
+      font-size: 10.5px;
       font-weight: 700;
-      color: #7bb4ff;
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: var(--emerald-soft);
+      color: #7bf1a8;
     }
+
+    .price-pill {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-sub);
+      background: rgba(255, 255, 255, 0.06);
+      padding: 3px 7px;
+      border-radius: 6px;
+    }
+
+    .cta {
+      flex: 0 0 auto;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--toss-bright);
+      white-space: nowrap;
+      padding-top: 2px;
+    }
+
+    .card-shell.highlight .cta {
+      color: #ffffff;
+    }
+
     .card-title {
-      font-size: 15.5px;
+      font-size: 15.2px;
       font-weight: 700;
       line-height: 1.4;
-      margin-bottom: 4px;
-      letter-spacing: -0.01em;
+      margin-bottom: 5px;
+      letter-spacing: -0.015em;
+      word-break: keep-all;
     }
+
     .card-desc {
-      font-size: 12.8px;
-      color: var(--muted);
-      line-height: 1.45;
+      font-size: 12.6px;
+      color: var(--text-sub);
+      line-height: 1.5;
+      word-break: keep-all;
     }
+
+    .card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 15px 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      font-size: 11.4px;
+      color: var(--text-muted);
+    }
+
+    .card-tip {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .copy-mini-btn {
+      flex: 0 0 auto;
+      min-height: 30px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-sub);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .copy-mini-btn:hover,
+    .copy-mini-btn:active {
+      border-color: var(--toss);
+      color: #ffffff;
+    }
+
+    .tip-strip {
+      margin-top: 16px;
+      padding: 11px 13px;
+      border-radius: var(--radius-md);
+      background: rgba(49, 130, 246, 0.09);
+      border: 1px solid rgba(49, 130, 246, 0.24);
+      font-size: 12px;
+      line-height: 1.52;
+      color: #b7d4ff;
+      word-break: keep-all;
+    }
+
     .empty {
       text-align: center;
-      color: var(--muted);
+      color: var(--text-sub);
       font-size: 13.5px;
-      padding: 28px 10px;
+      padding: 30px 12px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius-lg);
     }
-    footer {
-      margin-top: 26px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
+
+    /* Owner-only stats panel (?stats=1) */
+    .stats-panel {
+      display: none;
+      margin-top: 16px;
+      padding: 14px;
+      background: rgba(34, 197, 94, 0.08);
+      border: 1px solid rgba(34, 197, 94, 0.3);
+      border-radius: var(--radius-md);
+      font-size: 12px;
+      color: #bbf7d0;
+    }
+
+    .stats-panel.visible {
+      display: block;
+    }
+
+    .stats-panel h3 {
+      margin: 0 0 8px;
+      font-size: 13px;
+      color: #86efac;
+    }
+
+    .stats-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 3px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    /* FTC Disclosure Footer */
+    .ftc-box {
+      margin-top: 18px;
+      padding: 14px 15px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
       text-align: center;
       font-size: 11.5px;
-      line-height: 1.55;
-      color: #7c8599;
+      line-height: 1.6;
+      color: var(--text-muted);
+      word-break: keep-all;
+    }
+
+    .ftc-box strong {
+      display: block;
+      color: var(--text-sub);
+      margin-bottom: 3px;
+      font-size: 11.5px;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: max(22px, env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(20px);
+      background: rgba(16, 22, 36, 0.96);
+      border: 1px solid rgba(49, 130, 246, 0.45);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 99;
+      max-width: calc(100vw - 24px);
+      text-align: center;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 360px) {
+      .countdown-banner {
+        flex-wrap: wrap;
+      }
+      .countdown-timer {
+        width: 100%;
+        text-align: center;
+      }
     }
   </style>
 </head>
 <body>
   <main class="wrap">
     <header class="profile">
-      <div class="avatar">🚗</div>
-      <div class="handle" id="handle">@junseo7802026 · TOSS 3초결제</div>
-      <h1 id="title">준서의 팩트체크 꿀템 모음</h1>
-      <p class="subtitle" id="subtitle">내년 첫차 준비 · 겨울 차량/자취 가성비 생존템
-돈 두 번 안 쓰는 실사용 기준만 정리합니다</p>
+      <div class="avatar-ring">
+        <div class="avatar" aria-hidden="true">🚗</div>
+      </div>
+      <div class="handle-pill">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span id="handleText">@junseo7802026 · 100% TOSS 3초결제 · 실측 검수 완료</span>
+      </div>
+      <h1 id="profileTitle">준서의 토스쇼핑 실사용 좌표</h1>
+      <p class="subtitle" id="profileSubtitle">겨울 차량 · 원룸 자취 · 오아시스 · 뷰티
+별도 가입 없이 토스 앱 3초 결제되는 실사용 좌표만 모았습니다</p>
+      <div class="quick-actions">
+        <button type="button" class="action-btn" id="copyHubBtn">🔗 이 페이지 URL 복사</button>
+        <button type="button" class="action-btn" id="shareHubBtn">📤 친구에게 공유</button>
+      </div>
     </header>
 
+    <a
+      class="countdown-banner"
+      id="countdownBanner"
+      href="https://toss.shopping/_m/PfX6crPA"
+      target="_blank"
+      rel="noopener noreferrer sponsored"
+    >
+      <div class="countdown-left">
+        <span class="countdown-label">🔥 토스쇼핑 선착순 특가 · 자정 리셋까지</span>
+        <span class="countdown-sub">60일 내 최저가 선착순 특가 바로가기 →</span>
+      </div>
+      <div class="countdown-timer" id="midnightTimer" aria-live="off">--:--:--</div>
+    </a>
+
     <div class="search-box">
-      <span class="search-icon">🔍</span>
-      <input type="search" id="searchInput" placeholder="찾는 제품이나 키워드 검색 (예: 특가, 차량, 자취)" autocomplete="off" />
+      <span class="search-icon" aria-hidden="true">🔍</span>
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="제품·키워드 검색 (예: 성에, 문풍지, 핸드크림, 오아시스)"
+        autocomplete="off"
+        aria-label="토스쇼핑 좌표 검색"
+      />
     </div>
 
-    <nav class="tabs" id="tabs"></nav>
-    <section class="list" id="linkList"></section>
+    <nav class="tabs" id="tabs" aria-label="카테고리 필터"></nav>
+    <section class="list" id="linkList" aria-live="polite"></section>
 
-    <footer id="ftcNotice">
-      이 페이지의 링크는 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    <div class="tip-strip">
+      ⚡ <strong>토스 앱 3초 결제 팁:</strong> 링크 클릭 시 토스 앱으로 바로 열려 별도 회원가입·카드등록 없이 바로 결제할 수 있습니다. 인앱 브라우저에서 안 열리면 우측 상단 <strong>··· → 기본 브라우저로 열기</strong>를 눌러주세요.
+    </div>
+
+    <aside class="stats-panel" id="statsPanel">
+      <h3>📊 로컬 클릭 통계 (?stats=1 오너 전용)</h3>
+      <div id="statsBody"></div>
+    </aside>
+
+    <footer class="ftc-box" role="contentinfo">
+      <strong>공정거래위원회 경제적 이해관계 고지</strong>
+      <span id="ftcNotice">이 페이지의 링크는 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
     </footer>
   </main>
 
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
   <script>
+    const STORAGE_KEY = "toss_affiliate_hub_clicks_v2";
+    const FIXED_CATEGORIES = ["전체", "특가", "차량", "자취", "겨울"];
+
     const FALLBACK_DATA = {
+      profile: {
+        handle: "@junseo7802026",
+        title: "준서의 토스쇼핑 실사용 좌표",
+        subtitle: "겨울 차량 · 원룸 자취 · 오아시스 · 뷰티\n별도 가입 없이 토스 앱 3초 결제되는 실사용 좌표만 모았습니다",
+        badge: "100% TOSS 3초결제 · 실측 검수 완료"
+      },
+      tracking: {
+        endpoint: "/api/hub/click",
+        source: "toss_profile_hub"
+      },
       ftc_notice: "이 페이지의 링크는 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       links: [
         {
+          id: "toss-daily-deals",
+          platform: "toss",
           category: "특가",
-          badge: "HOT · 오늘 자정 마감",
+          extra_categories: [],
+          badge: "선착순 · 60일 최저가",
           highlight: true,
-          title: "오늘의 토스 하루특가 (1~3만 원대 생존템)",
-          desc: "품절 임박 선착순 특가 · 토스 앱 3초 결제 최저가 좌표",
+          fast_pay: true,
+          title: "토스쇼핑 선착순 특가 (60일 내 최저가)",
+          desc: "매일 자정 리셋되는 토스쇼핑 공식 선착순 특가 페이지로 바로 열립니다. 품절 전 오늘 뜬 특가부터 확인해 보세요.",
+          keywords: "선착순 특가 하루특가 최저가 타임특가 자정 마감 생활 자취",
+          price_tag: "60일 최저가",
+          search_tip: "토스쇼핑 선착순 특가관 직행",
           url: "https://toss.shopping/_m/PfX6crPA",
           cta: "오늘 특가 보기 →"
         },
         {
+          id: "car-winter-jump",
+          platform: "toss",
           category: "차량",
+          extra_categories: ["겨울"],
           badge: "겨울 차량 #1",
           highlight: false,
-          title: "겨울 차량 필수템 (점프스타터 · 성에제거 · 워셔액)",
-          desc: "영하 방전·앞유리 성에 10초 컷 대비 가성비 베스트 모음",
+          fast_pay: true,
+          title: "겨울 차량 소품 찾기 · 토스쇼핑 홈 바로가기",
+          desc: "토스쇼핑 홈으로 연결됩니다. 상단 검색창에 '성에제거 스프레이', '앞유리 성에커버', '김서림 방지', '열선방석', '점프스타터'를 검색해 보세요.",
+          keywords: "점프스타터 성에커버 앞유리 자석커버 성에제거 스프레이 스크래퍼 워셔액 김서림 안티포그 열선방석 시거잭 발열 겨울차량",
+          price_tag: "토스 홈 검색",
+          search_tip: "검색어: 성에제거 / 성에커버 / 열선방석 / 김서림",
           url: "https://toss.shopping/_m/nI8O3dZd",
-          cta: "바로 가기 →"
+          cta: "토스쇼핑 열기 →"
         },
         {
+          id: "car-first-pack",
+          platform: "toss",
           category: "차량",
+          extra_categories: [],
           badge: "첫차 필수 #2",
           highlight: false,
-          title: "첫차 3만 원 이하 필수템 4종 (거치대·수납·번호판)",
-          desc: "출고 전 장바구니 필수템 · 냉각 거치대 & 틈새수납함 모음",
+          fast_pay: true,
+          title: "첫차 3만 원 이하 소품 · 토스쇼핑 홈 검색",
+          desc: "토스쇼핑 홈으로 연결됩니다. '시트 틈새막이', '정전기 키홀더', '주차번호판', '탈출망치', '고체 방향제' 검색 후 토스 3초 결제로 비교해 보세요.",
+          keywords: "첫차 시트틈새 틈새쿠션 틈새수납 수납포켓 정전기 키홀더 방전 거치대 주차번호판 탈출망치 방향제",
+          price_tag: "1~3만 원대",
+          search_tip: "검색어: 시트틈새막이 / 정전기키홀더 / 탈출망치",
           url: "https://toss.shopping/_m/nI8O3dZd",
-          cta: "바로 가기 →"
+          cta: "토스쇼핑 열기 →"
         },
         {
+          id: "home-living-search",
+          platform: "toss",
           category: "자취",
-          badge: "식비 방어 #3",
+          extra_categories: ["겨울"],
+          badge: "원룸·욕실 소품 #3",
           highlight: false,
-          title: "자취생 식비 방어 · 토스 신선식품/생필품 특가",
-          desc: "배달비 아끼는 가성비 먹거리 & 자취방 쟁여템 모음",
-          url: "https://toss.shopping/_m/RCvL6WLc",
-          cta: "신선특가 보기 →"
+          fast_pay: true,
+          title: "원룸 방한·욕실·청소 소품 · 토스쇼핑 홈 검색",
+          desc: "토스쇼핑 홈으로 연결됩니다. '세안 손목밴드', '현관문 틈새막이', '결로 테이프', '무자국 문풍지', '배수구 트랩', '보풀제거기' 등 생활 소품을 바로 찾아보세요.",
+          keywords: "세안밴드 손목밴드 세수 물흘림 치약홀더 공중부양 클렌징폼 풍지판 현관문 틈새막이 우풍 배수구 트랩 머리카락 거름망 변기 리프터 변기솔 이염방지 시트 곰팡이 제거젤 먼지떨이 밀대 머그워머 보풀제거기 결로테이프 문풍지 에어캡 단열시트 풋워머 발난로",
+          price_tag: "3천~1만 원대",
+          search_tip: "검색어: 세안밴드 / 틈새막이 / 결로테이프 / 보풀제거기",
+          url: "https://toss.shopping/_m/nI8O3dZd",
+          cta: "토스쇼핑 열기 →"
         },
         {
-          category: "겨울",
-          badge: "보습/생활 #4",
+          id: "home-food-deals",
+          platform: "toss",
+          category: "자취",
+          extra_categories: [],
+          badge: "오아시스 새벽배송 #4",
           highlight: false,
-          title: "겨울철 건조함 방어 · 보습/뷰티 가성비 특가",
-          desc: "히터 바람 버티는 립밤·핸드크림·보습템 최저가 모음",
+          fast_pay: true,
+          title: "토스쇼핑 오아시스 · 신선식품 새벽배송",
+          desc: "매일 새벽 도착하는 토스쇼핑 오아시스 신선식품관으로 바로 열립니다. 배달비 아끼는 간편식·계란·식재료 장보기용.",
+          keywords: "자취 식비 신선식품 오아시스 새벽배송 밀키트 간편식 계란 과일 채소 장보기 먹거리 배달비",
+          price_tag: "새벽배송",
+          search_tip: "토스쇼핑 오아시스 신선식품관 직행",
+          url: "https://toss.shopping/_m/RCvL6WLc",
+          cta: "오아시스 보기 →"
+        },
+        {
+          id: "winter-care-beauty",
+          platform: "toss",
+          category: "겨울",
+          extra_categories: [],
+          badge: "겨울 보습·뷰티 #5",
+          highlight: false,
+          fast_pay: true,
+          title: "토스쇼핑 뷰티 · 매일 열리는 뷰티·보습 특가",
+          desc: "토스쇼핑 공식 뷰티관으로 바로 열립니다. 겨울 차 안 히터·실내 건조함 대비 핸드크림·립밤·보습크림 데일리 특가 확인.",
+          keywords: "겨울 보습 뷰티 립밤 핸드크림 수분크림 바디로션 건조함 히터 스킨케어 화장품",
+          price_tag: "매일 뷰티특가",
+          search_tip: "토스쇼핑 뷰티관 직행 (핸드크림·립밤·보습)",
           url: "https://toss.shopping/_m/Ps48cZZj",
           cta: "뷰티특가 보기 →"
         },
         {
+          id: "toss-best-ranking",
+          platform: "toss",
           category: "전체",
-          badge: "전체 랭킹",
+          extra_categories: [],
+          badge: "토스쇼핑 홈",
           highlight: false,
-          title: "토스쇼핑 실시간 인기 베스트 전체 보기",
-          desc: "지금 가장 많이 팔리는 가성비 랭킹 한눈에 확인",
+          fast_pay: true,
+          title: "토스쇼핑 메인 홈 전체 둘러보기",
+          desc: "특가부터 새벽배송까지 토스쇼핑 메인 홈으로 바로 이동합니다. 원하는 제품명 검색 후 토스 앱 3초 결제 가능.",
+          keywords: "랭킹 베스트 인기 전체 토스쇼핑 메인 홈 생활 욕실 차량 자취 겨울",
+          price_tag: "메인 홈",
+          search_tip: "토스쇼핑 메인 홈 직행",
           url: "https://toss.shopping/_m/nI8O3dZd",
-          cta: "랭킹 보기 →"
+          cta: "홈으로 이동 →"
         }
       ]
     };
 
+    let hubConfig = FALLBACK_DATA;
     let allLinks = FALLBACK_DATA.links;
     let activeCategory = "전체";
 
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2000);
+    }
+
+    async function copyText(text, okMsg) {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+        }
+        showToast(okMsg || "링크가 복사되었습니다!");
+      } catch {
+        showToast("복사에 실패했습니다. 직접 길게 눌러 복사해 주세요.");
+      }
+    }
+
+    // KST(UTC+9) 자정 마감 실시간 카운트다운
+    function updateMidnightCountdown() {
+      const now = new Date();
+      const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
+      const kstNow = new Date(utcMs + 9 * 3600000);
+      const kstMidnight = new Date(kstNow);
+      kstMidnight.setHours(24, 0, 0, 0);
+      const diffSec = Math.max(0, Math.floor((kstMidnight.getTime() - kstNow.getTime()) / 1000));
+      const hh = String(Math.floor(diffSec / 3600)).padStart(2, "0");
+      const mm = String(Math.floor((diffSec % 3600) / 60)).padStart(2, "0");
+      const ss = String(diffSec % 60).padStart(2, "0");
+      const el = document.getElementById("midnightTimer");
+      if (el) el.textContent = `${hh}:${mm}:${ss}`;
+    }
+
+    function loadLocalClicks() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      } catch {
+        return {};
+      }
+    }
+
+    function saveLocalClick(itemId) {
+      try {
+        const map = loadLocalClicks();
+        map[itemId] = (map[itemId] || 0) + 1;
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(map));
+      } catch {}
+    }
+
+    function canSendBeaconTo(endpoint) {
+      if (!endpoint) return false;
+      if (/^https?:\/\//i.test(endpoint)) return true;
+      if (window.location.protocol === "file:") return false;
+      const host = (window.location.hostname || "").toLowerCase();
+      // GitHub Pages 등 정적 호스팅에서 상대경로 /api/hub/click 404/405 노이즈 방지
+      if (host.endsWith(".github.io")) return false;
+      return true;
+    }
+
+    function trackClick(item) {
+      saveLocalClick(item.id);
+      renderStatsIfEnabled();
+
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "toss_hub_click", {
+          item_id: item.id,
+          platform: "toss",
+          category: item.category || ""
+        });
+      }
+
+      const endpoint = (hubConfig.tracking && hubConfig.tracking.endpoint) || "";
+      if (!canSendBeaconTo(endpoint)) return;
+
+      const payload = JSON.stringify({
+        item_id: item.id,
+        platform: "toss",
+        source: (hubConfig.tracking && hubConfig.tracking.source) || "toss_profile_hub",
+        target_url: item.url || ""
+      });
+
+      try {
+        if (navigator.sendBeacon) {
+          const blob = new Blob([payload], { type: "application/json" });
+          navigator.sendBeacon(endpoint, blob);
+        } else {
+          fetch(endpoint, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: payload,
+            keepalive: true
+          }).catch(() => {});
+        }
+      } catch {}
+    }
+
+    function renderStatsIfEnabled() {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("stats") !== "1") return;
+      const panel = document.getElementById("statsPanel");
+      const body = document.getElementById("statsBody");
+      panel.classList.add("visible");
+      const clicks = loadLocalClicks();
+      const total = Object.values(clicks).reduce((a, b) => a + b, 0);
+      const rows = allLinks.map(item => `
+        <div class="stats-row">
+          <span>${escapeHtml(item.id)}</span>
+          <strong>${clicks[item.id] || 0}회</strong>
+        </div>
+      `).join("");
+      body.innerHTML = `<div class="stats-row"><span>총 로컬 클릭</span><strong>${total}회</strong></div>${rows}`;
+    }
+
+    function renderProfile() {
+      const p = hubConfig.profile || {};
+      if (p.handle && p.badge) {
+        document.getElementById("handleText").textContent = `${p.handle} · ${p.badge}`;
+      }
+      if (p.title) document.getElementById("profileTitle").textContent = p.title;
+      if (p.subtitle) document.getElementById("profileSubtitle").textContent = p.subtitle;
+      if (hubConfig.ftc_notice) {
+        document.getElementById("ftcNotice").textContent = hubConfig.ftc_notice;
+      }
+      const hotDeal = allLinks.find(x => x.highlight) || allLinks[0];
+      if (hotDeal && hotDeal.url) {
+        const banner = document.getElementById("countdownBanner");
+        banner.href = hotDeal.url;
+        banner.onclick = () => trackClick(hotDeal);
+      }
+    }
+
     function renderTabs() {
-      const cats = ["전체", ...new Set(allLinks.map(i => i.category).filter(c => c !== "전체"))];
+      const dynamicCats = allLinks.map(i => i.category).filter(Boolean);
+      const cats = [...new Set([...FIXED_CATEGORIES, ...dynamicCats])];
       const tabsEl = document.getElementById("tabs");
       tabsEl.innerHTML = cats.map(c =>
-        `<button class="tab ${c === activeCategory ? "active" : ""}" data-cat="${c}">${c}</button>`
+        `<button type="button" class="tab ${c === activeCategory ? "active" : ""}" data-cat="${escapeHtml(c)}">${escapeHtml(c)}</button>`
       ).join("");
       tabsEl.querySelectorAll(".tab").forEach(btn => {
         btn.addEventListener("click", () => {
@@ -306,45 +905,107 @@
       });
     }
 
+    function matchesCategory(item, cat) {
+      if (cat === "전체") return true;
+      if (item.category === cat) return true;
+      return Array.isArray(item.extra_categories) && item.extra_categories.includes(cat);
+    }
+
     function renderLinks() {
       const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
       const filtered = allLinks.filter(item => {
-        const matchCat = activeCategory === "전체" || item.category === activeCategory;
-        const matchQ = !q || (item.title + " " + item.desc + " " + item.badge + " " + item.category).toLowerCase().includes(q);
-        return matchCat && matchQ;
+        const matchCat = matchesCategory(item, activeCategory);
+        const hay = `${item.title} ${item.desc} ${item.badge} ${item.category} ${item.keywords || ""} ${item.search_tip || ""}`.toLowerCase();
+        return matchCat && (!q || hay.includes(q));
       });
+
       const listEl = document.getElementById("linkList");
       if (!filtered.length) {
-        listEl.innerHTML = `<div class="empty">일치하는 꿀템이 없어요. 검색어를 지워보세요!</div>`;
+        listEl.innerHTML = `<div class="empty">일치하는 토스쇼핑 좌표가 없어요. 다른 키워드로 검색해 보세요!</div>`;
         return;
       }
+
       listEl.innerHTML = filtered.map(item => `
-        <a class="card ${item.highlight ? "highlight" : ""}" href="${item.url}" target="_blank" rel="noopener noreferrer">
-          <div class="card-top">
-            <span class="badge">${item.badge}</span>
-            <span class="arrow">${item.cta || "바로 가기 →"}</span>
+        <article class="card-shell ${item.highlight ? "highlight" : ""}">
+          <a
+            class="card-link"
+            href="${escapeHtml(item.url)}"
+            target="_blank"
+            rel="noopener noreferrer sponsored"
+            data-id="${escapeHtml(item.id)}"
+          >
+            <div class="card-top">
+              <div class="badges">
+                <span class="badge">${escapeHtml(item.badge)}</span>
+                <span class="badge-fast">⚡ 토스 3초결제</span>
+                ${item.price_tag ? `<span class="price-pill">${escapeHtml(item.price_tag)}</span>` : ""}
+              </div>
+              <span class="cta">${escapeHtml(item.cta || "바로 가기 →")}</span>
+            </div>
+            <div class="card-title">${escapeHtml(item.title)}</div>
+            <div class="card-desc">${escapeHtml(item.desc)}</div>
+          </a>
+          <div class="card-foot">
+            <span class="card-tip">${escapeHtml(item.search_tip || "토스 앱 3초 결제 연동")}</span>
+            <button type="button" class="copy-mini-btn" data-copy-url="${escapeHtml(item.url)}">📋 링크 복사</button>
           </div>
-          <div class="card-title">${item.title}</div>
-          <div class="card-desc">${item.desc}</div>
-        </a>
+        </article>
       `).join("");
+
+      listEl.querySelectorAll(".card-link").forEach(linkEl => {
+        const item = allLinks.find(x => x.id === linkEl.dataset.id);
+        if (!item) return;
+        linkEl.addEventListener("click", () => trackClick(item));
+      });
+
+      listEl.querySelectorAll(".copy-mini-btn").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          copyText(btn.dataset.copyUrl, "토스쇼핑 좌표 URL을 복사했습니다!");
+        });
+      });
     }
 
     document.getElementById("searchInput").addEventListener("input", renderLinks);
 
-    fetch("./links.json?v=" + Date.now())
-      .then(r => r.ok ? r.json() : null)
-      .then(data => {
-        if (data && Array.isArray(data.links) && data.links.length) {
-          allLinks = data.links;
-          if (data.ftc_notice) document.getElementById("ftcNotice").textContent = data.ftc_notice;
-        }
-      })
-      .catch(() => {})
-      .finally(() => {
-        renderTabs();
-        renderLinks();
-      });
+    document.getElementById("copyHubBtn").addEventListener("click", () => {
+      copyText(window.location.href, "허브 페이지 주소를 복사했습니다!");
+    });
+
+    document.getElementById("shareHubBtn").addEventListener("click", async () => {
+      const shareData = {
+        title: (hubConfig.profile && hubConfig.profile.title) || document.title,
+        text: "토스쇼핑 선착순 특가 · 차량 · 자취 · 오아시스 · 뷰티 실사용 좌표 모음",
+        url: window.location.href
+      };
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch {}
+      }
+      copyText(window.location.href, "공유용 허브 주소를 복사했습니다!");
+    });
+
+    updateMidnightCountdown();
+    setInterval(updateMidnightCountdown, 1000);
+
+    const canFetchJson = window.location.protocol !== "file:";
+    const loadPromise = canFetchJson
+      ? fetch("./links.json?v=" + Date.now()).then(r => (r.ok ? r.json() : null)).catch(() => null)
+      : Promise.resolve(null);
+
+    loadPromise.then(data => {
+      if (data && Array.isArray(data.links) && data.links.length) {
+        hubConfig = Object.assign({}, FALLBACK_DATA, data);
+        allLinks = data.links;
+      }
+      renderProfile();
+      renderTabs();
+      renderLinks();
+      renderStatsIfEnabled();
+    });
   </script>
 </body>
 </html>

@@ -8,10 +8,20 @@
   "ftc_notice": "이 페이지의 링크는 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "links": [
     {
+      "id": "wash-wrist-band",
+      "category": "자취",
+      "badge": "NEW · 스레드 화제템 #1",
+      "highlight": true,
+      "title": "세수할 때 소매 젖음 방지 실리콘 손목 물막이 밴드",
+      "desc": "수면잠옷 소매·팔꿈치 물 흐름 완벽 차단 · 토스 3초결제 특가",
+      "url": "https://toss.shopping/_m/PfX6crPA",
+      "cta": "토스 특가 바로 보기"
+    },
+    {
       "id": "toss-deals",
       "category": "특가",
       "badge": "HOT · 오늘 자정 마감",
-      "highlight": true,
+      "highlight": false,
       "title": "오늘의 토스 하루특가 (1~3만 원대 생존템)",
       "desc": "품절 임박 선착순 특가 · 토스 앱 3초 결제 최저가 좌표",
       "url": "https://toss.shopping/_m/PfX6crPA",

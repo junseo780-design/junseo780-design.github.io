@@ -10,12 +10,42 @@
     {
       "id": "wash-wrist-band",
       "category": "자취",
-      "badge": "NEW · 스레드 화제템 #1",
+      "badge": "스레드 화제 #1",
       "highlight": true,
       "title": "세수할 때 소매 젖음 방지 실리콘 손목 물막이 밴드",
       "desc": "수면잠옷 소매·팔꿈치 물 흐름 완벽 차단 · 토스 3초결제 특가",
       "url": "https://toss.shopping/_m/PfX6crPA",
       "cta": "토스 특가 바로 보기"
+    },
+    {
+      "id": "frost-cover",
+      "category": "차량",
+      "badge": "겨울 차량 #2",
+      "highlight": false,
+      "title": "아침 1초 컷 · 차량 앞유리 자석 성에방지 커버",
+      "desc": "카드로 10분 긁을 필요 없이 아침에 쫙 걷어내면 끝",
+      "url": "https://toss.shopping/_m/nI8O3dZd",
+      "cta": "토스쇼핑에서 보기"
+    },
+    {
+      "id": "door-draft-stopper",
+      "category": "자취",
+      "badge": "난방비 방어 #3",
+      "highlight": false,
+      "title": "현관문 하단 실리콘 틈새 바람막이 (외풍 차단)",
+      "desc": "문틈 찬바람·복도 소음·벌레 한 번에 막는 자취 생존템",
+      "url": "https://toss.shopping/_m/PfX6crPA",
+      "cta": "토스 특가 바로 보기"
+    },
+    {
+      "id": "seat-gap-organizer",
+      "category": "차량",
+      "badge": "첫차 필수 #4",
+      "highlight": false,
+      "title": "차량 시트 틈새 낙하방지 가죽 수납함",
+      "desc": "카드·에어팟·스마트폰 시트 틈새 빠짐 원천 차단",
+      "url": "https://toss.shopping/_m/nI8O3dZd",
+      "cta": "토스쇼핑에서 보기"
     },
     {
       "id": "toss-deals",

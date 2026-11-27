@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>준서의 팩트체크 꿀템 모음 | 토스 최저가 좌표</title>
+  <meta name="description" content="내년 첫차 준비 · 겨울 차량/자취 가성비 생존템 · 오늘의 토스 하루특가 최저가 좌표 모음" />
+  <meta property="og:title" content="준서의 팩트체크 꿀템 모음 | 토스 최저가 좌표" />
+  <meta property="og:description" content="돈 두 번 안 쓰는 실사용 기준 차량·자취·하루특가 좌표 모음" />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg: #0f1117;
+      --card: #181c26;
+      --card-hover: #1f2533;
+      --accent: #3182f6;
+      --accent-soft: rgba(49, 130, 246, 0.16);
+      --hot: #ff4d4f;
+      --hot-soft: rgba(255, 77, 79, 0.16);
+      --text: #f2f4f8;
+      --muted: #9aa4b8;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top, #182338 0%, var(--bg) 48%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 480px;
+      padding: 28px 16px 40px;
+    }
+    .profile {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 22px;
+      margin: 0 auto 12px;
+      background: linear-gradient(135deg, #3182f6 0%, #1b64da 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      box-shadow: 0 10px 28px rgba(49, 130, 246, 0.35);
+    }
+    .handle {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #6aa8ff;
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--muted);
+      white-space: pre-line;
+    }
+    .search-box {
+      position: relative;
+      margin: 18px 0 12px;
+    }
+    .search-box input {
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px 12px 38px;
+      color: var(--text);
+      font-size: 14px;
+      outline: none;
+    }
+    .search-box input:focus {
+      border-color: var(--accent);
+    }
+    .search-icon {
+      position: absolute;
+      left: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 14px;
+      opacity: 0.65;
+    }
+    .tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      flex: 0 0 auto;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 15px 16px;
+      transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease;
+    }
+    .card:hover, .card:active {
+      background: var(--card-hover);
+      transform: translateY(-1px);
+      border-color: rgba(49, 130, 246, 0.45);
+    }
+    .card.highlight {
+      background: linear-gradient(135deg, rgba(49, 130, 246, 0.22) 0%, rgba(24, 28, 38, 0.96) 70%);
+      border-color: rgba(49, 130, 246, 0.6);
+      box-shadow: 0 8px 24px rgba(49, 130, 246, 0.18);
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: #7bb4ff;
+    }
+    .card.highlight .badge {
+      background: var(--hot-soft);
+      color: #ff7875;
+    }
+    .arrow {
+      font-size: 12px;
+      font-weight: 700;
+      color: #7bb4ff;
+    }
+    .card-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      line-height: 1.4;
+      margin-bottom: 4px;
+      letter-spacing: -0.01em;
+    }
+    .card-desc {
+      font-size: 12.8px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13.5px;
+      padding: 28px 10px;
+    }
+    footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: #7c8599;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="profile">
+      <div class="avatar">🚗</div>
+      <div class="handle" id="handle">@junseo7802026 · TOSS 3초결제</div>
+      <h1 id="title">준서의 팩트체크 꿀템 모음</h1>
+      <p class="subtitle" id="subtitle">내년 첫차 준비 · 겨울 차량/자취 가성비 생존템
+돈 두 번 안 쓰는 실사용 기준만 정리합니다</p>
+    </header>
+
+    <div class="search-box">
+      <span class="search-icon">🔍</span>
+      <input type="search" id="searchInput" placeholder="찾는 제품이나 키워드 검색 (예: 특가, 차량, 자취)" autocomplete="off" />
+    </div>
+
+    <nav class="tabs" id="tabs"></nav>
+    <section class="list" id="linkList"></section>
+
+    <footer id="ftcNotice">
+      이 페이지의 링크는 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </footer>
+  </main>
+
+  <script>
+    const FALLBACK_DATA = {
+      ftc_notice: "이 페이지의 링크는 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      links: [
+        {
+          category: "특가",
+          badge: "HOT · 오늘 자정 마감",
+          highlight: true,
+          title: "오늘의 토스 하루특가 (1~3만 원대 생존템)",
+          desc: "품절 임박 선착순 특가 · 토스 앱 3초 결제 최저가 좌표",
+          url: "https://toss.shopping/_m/PfX6crPA",
+          cta: "오늘 특가 보기 →"
+        },
+        {
+          category: "차량",
+          badge: "겨울 차량 #1",
+          highlight: false,
+          title: "겨울 차량 필수템 (점프스타터 · 성에제거 · 워셔액)",
+          desc: "영하 방전·앞유리 성에 10초 컷 대비 가성비 베스트 모음",
+          url: "https://toss.shopping/_m/nI8O3dZd",
+          cta: "바로 가기 →"
+        },
+        {
+          category: "차량",
+          badge: "첫차 필수 #2",
+          highlight: false,
+          title: "첫차 3만 원 이하 필수템 4종 (거치대·수납·번호판)",
+          desc: "출고 전 장바구니 필수템 · 냉각 거치대 & 틈새수납함 모음",
+          url: "https://toss.shopping/_m/nI8O3dZd",
+          cta: "바로 가기 →"
+        },
+        {
+          category: "자취",
+          badge: "식비 방어 #3",
+          highlight: false,
+          title: "자취생 식비 방어 · 토스 신선식품/생필품 특가",
+          desc: "배달비 아끼는 가성비 먹거리 & 자취방 쟁여템 모음",
+          url: "https://toss.shopping/_m/RCvL6WLc",
+          cta: "신선특가 보기 →"
+        },
+        {
+          category: "겨울",
+          badge: "보습/생활 #4",
+          highlight: false,
+          title: "겨울철 건조함 방어 · 보습/뷰티 가성비 특가",
+          desc: "히터 바람 버티는 립밤·핸드크림·보습템 최저가 모음",
+          url: "https://toss.shopping/_m/Ps48cZZj",
+          cta: "뷰티특가 보기 →"
+        },
+        {
+          category: "전체",
+          badge: "전체 랭킹",
+          highlight: false,
+          title: "토스쇼핑 실시간 인기 베스트 전체 보기",
+          desc: "지금 가장 많이 팔리는 가성비 랭킹 한눈에 확인",
+          url: "https://toss.shopping/_m/nI8O3dZd",
+          cta: "랭킹 보기 →"
+        }
+      ]
+    };
+
+    let allLinks = FALLBACK_DATA.links;
+    let activeCategory = "전체";
+
+    function renderTabs() {
+      const cats = ["전체", ...new Set(allLinks.map(i => i.category).filter(c => c !== "전체"))];
+      const tabsEl = document.getElementById("tabs");
+      tabsEl.innerHTML = cats.map(c =>
+        `<button class="tab ${c === activeCategory ? "active" : ""}" data-cat="${c}">${c}</button>`
+      ).join("");
+      tabsEl.querySelectorAll(".tab").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeCategory = btn.dataset.cat;
+          renderTabs();
+          renderLinks();
+        });
+      });
+    }
+
+    function renderLinks() {
+      const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
+      const filtered = allLinks.filter(item => {
+        const matchCat = activeCategory === "전체" || item.category === activeCategory;
+        const matchQ = !q || (item.title + " " + item.desc + " " + item.badge + " " + item.category).toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+      const listEl = document.getElementById("linkList");
+      if (!filtered.length) {
+        listEl.innerHTML = `<div class="empty">일치하는 꿀템이 없어요. 검색어를 지워보세요!</div>`;
+        return;
+      }
+      listEl.innerHTML = filtered.map(item => `
+        <a class="card ${item.highlight ? "highlight" : ""}" href="${item.url}" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <span class="badge">${item.badge}</span>
+            <span class="arrow">${item.cta || "바로 가기 →"}</span>
+          </div>
+          <div class="card-title">${item.title}</div>
+          <div class="card-desc">${item.desc}</div>
+        </a>
+      `).join("");
+    }
+
+    document.getElementById("searchInput").addEventListener("input", renderLinks);
+
+    fetch("./links.json?v=" + Date.now())
+      .then(r => r.ok ? r.json() : null)
+      .then(data => {
+        if (data && Array.isArray(data.links) && data.links.length) {
+          allLinks = data.links;
+          if (data.ftc_notice) document.getElementById("ftcNotice").textContent = data.ftc_notice;
+        }
+      })
+      .catch(() => {})
+      .finally(() => {
+        renderTabs();
+        renderLinks();
+      });
+  </script>
+</body>
+</html>

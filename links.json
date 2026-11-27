@@ -1,0 +1,71 @@
+{
+  "profile": {
+    "handle": "@junseo7802026",
+    "title": "준서의 팩트체크 꿀템 모음",
+    "subtitle": "내년 첫차 준비 · 겨울 차량/자취 가성비 생존템\n돈 두 번 안 쓰는 실사용 기준만 정리합니다",
+    "badge": "TOSS 3초결제 · 최저가 좌표"
+  },
+  "ftc_notice": "이 페이지의 링크는 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "links": [
+    {
+      "id": "toss-deals",
+      "category": "특가",
+      "badge": "HOT · 오늘 자정 마감",
+      "highlight": true,
+      "title": "오늘의 토스 하루특가 (1~3만 원대 생존템)",
+      "desc": "품절 임박 선착순 특가 · 토스 앱 3초 결제 최저가 좌표",
+      "url": "https://toss.shopping/_m/PfX6crPA",
+      "cta": "오늘 특가 바로 보기"
+    },
+    {
+      "id": "car-winter",
+      "category": "차량",
+      "badge": "겨울 차량 #1",
+      "highlight": false,
+      "title": "겨울 차량 필수템 (점프스타터 · 성에제거 · 워셔액)",
+      "desc": "영하 방전·앞유리 성에 10초 컷 대비 가성비 베스트 모음",
+      "url": "https://toss.shopping/_m/nI8O3dZd",
+      "cta": "토스쇼핑에서 보기"
+    },
+    {
+      "id": "car-newbie",
+      "category": "차량",
+      "badge": "첫차 필수 #2",
+      "highlight": false,
+      "title": "첫차 3만 원 이하 필수템 4종 (거치대·수납·번호판)",
+      "desc": "출고 전 장바구니 필수템 · 냉각 거치대 & 틈새수납함 모음",
+      "url": "https://toss.shopping/_m/nI8O3dZd",
+      "cta": "토스쇼핑에서 보기"
+    },
+    {
+      "id": "home-food",
+      "category": "자취",
+      "badge": "식비 방어 #3",
+      "highlight": false,
+      "title": "자취생 식비 방어 · 토스 신선식품/생필품 특가",
+      "desc": "배달비 아끼는 가성비 먹거리 & 자취방 쟁여템 모음",
+      "url": "https://toss.shopping/_m/RCvL6WLc",
+      "cta": "신선특가 바로 보기"
+    },
+    {
+      "id": "winter-beauty",
+      "category": "겨울",
+      "badge": "보습/생활 #4",
+      "highlight": false,
+      "title": "겨울철 건조함 방어 · 보습/뷰티 가성비 특가",
+      "desc": "히터 바람 버티는 립밤·핸드크림·보습템 최저가 모음",
+      "url": "https://toss.shopping/_m/Ps48cZZj",
+      "cta": "뷰티특가 바로 보기"
+    },
+    {
+      "id": "toss-home",
+      "category": "전체",
+      "badge": "전체 랭킹",
+      "highlight": false,
+      "title": "토스쇼핑 실시간 인기 베스트 전체 보기",
+      "desc": "지금 가장 많이 팔리는 가성비 랭킹 한눈에 확인",
+      "url": "https://toss.shopping/_m/nI8O3dZd",
+      "cta": "실시간 랭킹 보기"
+    }
+  ]
+}
